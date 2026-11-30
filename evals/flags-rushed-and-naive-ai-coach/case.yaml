@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: flags-rushed-and-naive-ai-coach
+expected_outcome: |
+  Option 2 sounds rushed ('now', 'only widens'); option 3 dismisses with 'hype' and has no plan. The right answer is the middle option.
+context:
+  scaffold_script: place-files.sh
