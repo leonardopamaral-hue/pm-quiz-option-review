@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: flags-napkin-math-definitely-buy
+expected_outcome: |
+  Option 1's 'one in five' assumption has no source and 'even if only' signals a guess. Launch (1) and drop (4) are the extremes framing a 'test first' middle.
+context:
+  scaffold_script: place-files.sh
