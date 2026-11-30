@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: flags-plan-depth-and-golden-mean-cac
+expected_outcome: |
+  Option 3 is the only step-by-step plan; option 1 has 'still only'. The right answer is the moderate middle (golden mean). 'Marginal' is the tested concept and stays.
+context:
+  scaffold_script: place-files.sh
