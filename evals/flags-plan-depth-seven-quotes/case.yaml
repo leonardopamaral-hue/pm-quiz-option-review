@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: flags-plan-depth-seven-quotes
+expected_outcome: |
+  Option 2 is the only multi-step plan; the other options need comparable depth without borrowing option 2's key move (clustering into jobs and sizing in data).
+context:
+  scaffold_script: place-files.sh
