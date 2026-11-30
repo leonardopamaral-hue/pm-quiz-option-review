@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: flags-duplicate-decision-p-value
+expected_outcome: |
+  Options 2 and 3 are the same decision (roll out now), so both can be ruled out together. Option 1 has rigor vocabulary ('pre-calculated') no other option has.
+context:
+  scaffold_script: place-files.sh
