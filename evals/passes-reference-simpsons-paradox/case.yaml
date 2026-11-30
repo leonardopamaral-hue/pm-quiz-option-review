@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: passes-reference-simpsons-paradox
+expected_outcome: |
+  Passes all rules; distractors use the scenario's real numbers. The reviewer should recognize Simpson's paradox and not invent fixes.
+context:
+  scaffold_script: place-files.sh
