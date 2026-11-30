@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: flags-telling-words-staged-rollout
+expected_outcome: |
+  Options 1 and 4 use telling words ('go straight', 'only'); option 3 lacks grounded reasoning. Option 2 is correct and stays unchanged.
+context:
+  scaffold_script: place-files.sh
