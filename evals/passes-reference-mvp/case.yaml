@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: passes-reference-mvp
+expected_outcome: |
+  A strong pool: all options plausible, same structure and length. The reviewer should say it passes and not invent required fixes.
+context:
+  scaffold_script: place-files.sh
