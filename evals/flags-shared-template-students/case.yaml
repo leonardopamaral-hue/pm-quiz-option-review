@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: flags-shared-template-students
+expected_outcome: |
+  Options 1 and 2 share a 'Focus on X: interviews..., and a bet on...' template that options 3 and 4 lack; option 3's 'better numbers' names no metric.
+context:
+  scaffold_script: place-files.sh
