@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: flags-missing-tradeoff-invite-buddy
+expected_outcome: |
+  Variant A is the only option without a 'but' trade-off, so it stands out structurally. A rewrite gives it a real downside while keeping it correct.
+context:
+  scaffold_script: place-files.sh
