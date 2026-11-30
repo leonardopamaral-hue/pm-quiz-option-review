@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: flags-single-option-depth-brazil
+expected_outcome: |
+  Only option 2 lacks plan depth; options 1 and 3 already have steps. Option 3 stays unchanged.
+context:
+  scaffold_script: place-files.sh
